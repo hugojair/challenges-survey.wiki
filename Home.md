@@ -1,4 +1,4 @@
-Welcome to the challenges-survey wiki!
+# Welcome to the challenges-survey wiki!
 
 This repository contains links and materials associated to the following publication:
 
